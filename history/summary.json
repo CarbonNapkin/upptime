@@ -31,7 +31,7 @@
     "time": 135,
     "timeDay": 97,
     "timeWeek": 126,
-    "timeMonth": 122,
+    "timeMonth": 123,
     "timeYear": 135,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 143,
     "timeDay": 151,
     "timeWeek": 135,
-    "timeMonth": 128,
+    "timeMonth": 129,
     "timeYear": 143,
     "dailyMinutesDown": {}
   },
@@ -67,7 +67,7 @@
     "time": 135,
     "timeDay": 132,
     "timeWeek": 149,
-    "timeMonth": 141,
+    "timeMonth": 142,
     "timeYear": 135,
     "dailyMinutesDown": {}
   },
@@ -85,7 +85,7 @@
     "time": 322,
     "timeDay": 356,
     "timeWeek": 304,
-    "timeMonth": 328,
+    "timeMonth": 330,
     "timeYear": 322,
     "dailyMinutesDown": {
       "2026-06-23": 255
@@ -105,7 +105,7 @@
     "time": 170,
     "timeDay": 253,
     "timeWeek": 284,
-    "timeMonth": 243,
+    "timeMonth": 246,
     "timeYear": 170,
     "dailyMinutesDown": {
       "2026-05-30": 37
@@ -125,7 +125,7 @@
     "time": 292,
     "timeDay": 203,
     "timeWeek": 208,
-    "timeMonth": 455,
+    "timeMonth": 464,
     "timeYear": 292,
     "dailyMinutesDown": {}
   },
@@ -134,16 +134,16 @@
     "url": "https://api.carbonnapkin.com/health/crons",
     "icon": "https://carbonnapkin.com/favicon.svg",
     "slug": "crons",
-    "status": "up",
+    "status": "down",
     "uptime": "97.27%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.27%",
     "time": 338,
-    "timeDay": 211,
-    "timeWeek": 254,
-    "timeMonth": 911,
+    "timeDay": 282,
+    "timeWeek": 273,
+    "timeMonth": 918,
     "timeYear": 338,
     "dailyMinutesDown": {
       "2026-05-14": 884,
@@ -170,7 +170,7 @@
     "time": 243,
     "timeDay": 183,
     "timeWeek": 162,
-    "timeMonth": 197,
+    "timeMonth": 198,
     "timeYear": 243,
     "dailyMinutesDown": {}
   },
@@ -188,7 +188,7 @@
     "time": 272,
     "timeDay": 299,
     "timeWeek": 228,
-    "timeMonth": 231,
+    "timeMonth": 234,
     "timeYear": 272,
     "dailyMinutesDown": {}
   },
@@ -206,7 +206,7 @@
     "time": 377,
     "timeDay": 379,
     "timeWeek": 351,
-    "timeMonth": 341,
+    "timeMonth": 346,
     "timeYear": 377,
     "dailyMinutesDown": {}
   },
@@ -224,7 +224,7 @@
     "time": 585,
     "timeDay": 370,
     "timeWeek": 594,
-    "timeMonth": 620,
+    "timeMonth": 609,
     "timeYear": 585,
     "dailyMinutesDown": {}
   },
@@ -234,11 +234,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/cloudflare.com.ico",
     "slug": "render-reserve",
     "status": "up",
-    "uptime": "98.41%",
+    "uptime": "98.42%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.41%",
+    "uptimeYear": "98.42%",
     "time": 288,
     "timeDay": 191,
     "timeWeek": 244,
@@ -265,7 +265,7 @@
     "time": 513,
     "timeDay": 409,
     "timeWeek": 483,
-    "timeMonth": 555,
+    "timeMonth": 563,
     "timeYear": 513,
     "dailyMinutesDown": {}
   },
@@ -283,7 +283,7 @@
     "time": 291,
     "timeDay": 278,
     "timeWeek": 227,
-    "timeMonth": 275,
+    "timeMonth": 278,
     "timeYear": 291,
     "dailyMinutesDown": {}
   },
@@ -301,7 +301,7 @@
     "time": 478,
     "timeDay": 596,
     "timeWeek": 599,
-    "timeMonth": 638,
+    "timeMonth": 640,
     "timeYear": 478,
     "dailyMinutesDown": {}
   },
@@ -319,7 +319,7 @@
     "time": 360,
     "timeDay": 359,
     "timeWeek": 450,
-    "timeMonth": 460,
+    "timeMonth": 470,
     "timeYear": 360,
     "dailyMinutesDown": {}
   },
@@ -355,7 +355,7 @@
     "time": 288,
     "timeDay": 237,
     "timeWeek": 222,
-    "timeMonth": 251,
+    "timeMonth": 254,
     "timeYear": 288,
     "dailyMinutesDown": {}
   },
@@ -373,7 +373,7 @@
     "time": 416,
     "timeDay": 296,
     "timeWeek": 361,
-    "timeMonth": 402,
+    "timeMonth": 406,
     "timeYear": 416,
     "dailyMinutesDown": {}
   },
@@ -391,7 +391,7 @@
     "time": 227,
     "timeDay": 194,
     "timeWeek": 187,
-    "timeMonth": 236,
+    "timeMonth": 238,
     "timeYear": 227,
     "dailyMinutesDown": {}
   }
